@@ -16207,7 +16207,7 @@
     "sponsor": {
       "type": "User",
       "login": "JoshuaKGoldberg",
-      "name": "Josh Ghoulberg 👻",
+      "name": "Josh Goldberg",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3335181?u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
       "websiteUrl": "http://joshuakgoldberg.com",
       "linkUrl": "https://github.com/JoshuaKGoldberg",
@@ -18346,7 +18346,7 @@
           "sponsorable": {
             "__typename": "User",
             "login": "JoshuaKGoldberg",
-            "name": "Josh Ghoulberg 👻",
+            "name": "Josh Goldberg",
             "avatarUrl": "https://avatars.githubusercontent.com/u/3335181?u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
             "websiteUrl": "http://www.joshuakgoldberg.com"
           }
